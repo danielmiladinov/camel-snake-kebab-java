@@ -20,6 +20,7 @@
 .socket-repl-port
 .sw*
 .vscode
+.DS_Store
 *.class
 *.jar
 *.swp
